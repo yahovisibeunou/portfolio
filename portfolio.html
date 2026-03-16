@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Mercer - Portfolio Cybersecurity</title>
+    <!-- Google Fonts pour une typographie moderne -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <!-- Font Awesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Fichier CSS principal -->
+    <link rel="stylesheet" href="stylee.css">
+</head>
+<body>
+    <!-- Effet de lignes Matrix en arrière-plan -->
+    <div class="matrix-bg"></div>
+    
+    <!-- NAVBAR FIXE -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="glow-text">&lt;Sibeunou nanseu yahovi/&gt;</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#apropos" class="nav-link">À propos</a></li>
+                <li><a href="#competences" class="nav-link">Compétences</a></li>
+                <li><a href="#projets" class="nav-link">Projets</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="accueil" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="profile-img-container">
+                    <img src="https://via.placeholder.com/200x200/0a192f/00ff00?text=AM" alt="Alex Mercer" class="profile-img">
+                    <div class="glow-circle"></div>
+                </div>
+                <h1 class="glow-text">Sibeunou Nanseu Yahovi</h1>
+                <h2>Cybersecurity Student | Ethical Hacker</h2>
+                <div class="terminal-text">
+                    <span class="typed-text"></span>
+                    <span class="cursor">&nbsp;</span>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#projets" class="btn primary-btn">Voir mes projets</a>
+                    <a href="#contact" class="btn secondary-btn">Me contacter</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION À PROPOS -->
+    <section id="apropos" class="about">
+        <div class="container">
+            <h2 class="section-title glow-text">_qui suis-je</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Étudiant passionné en cybersécurité, spécialisé dans le hacking éthique et la sécurité offensive. Actuellement en dernière année de Master en Sécurité des Systèmes d'Information, je combine rigueur académique et pratique intensive en laboratoire personnel.</p>
+                    <p>Mon parcours : Licence en Informatique (Université de Douala), Certification CEH pratique, et plusieurs CTF competitions. Je crois fermement que la meilleure défense est une bonne compréhension des techniques d'attaque.</p>
+                    <p>Quand je ne suis pas en train de coder ou de tester des systèmes, je partage mes connaissances sur la sécurité informatique à travers des articles techniques et des workshops.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">3+</span>
+                        <span class="stat-label">Années d'expérience</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">15+</span>
+                        <span class="stat-label">Projets réalisés</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">5</span>
+                        <span class="stat-label">Certifications</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION COMPÉTENCES -->
+    <section id="competences" class="skills">
+        <div class="container">
+            <h2 class="section-title glow-text">_compétences_techniques</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Network Security</h3>
+                    <p>Firewalls, IDS/IPS, VPN, Wireshark</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-skull"></i>
+                    <h3>Ethical Hacking</h3>
+                    <p>Metasploit, Burp Suite, Kali Linux</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-lock"></i>
+                    <h3>Cryptography</h3>
+                    <p>RSA, AES, Hashing, PKI</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-linux"></i>
+                    <h3>Linux</h3>
+                    <p>Administration, Bash scripting</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-python"></i>
+                    <h3>Python</h3>
+                    <p>Scripting, Automation, Tools</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-globe"></i>
+                    <h3>Web Security</h3>
+                    <p>OWASP Top 10, SQLi, XSS</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-microscope"></i>
+                    <h3>Digital Forensics</h3>
+                    <p>Autopsy, FTK, Memory analysis</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION PROJETS -->
+    <section id="projets" class="projects">
+        <div class="container">
+            <h2 class="section-title glow-text">_projets_récents</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/300x200/0a192f/00ff00?text=Port+Scanner" alt="Port Scanner">
+                    <div class="project-info">
+                        <h3>Port Scanner en Python</h3>
+                        <p>Scanner multi-threadé avec identification de services et bannering.</p>
+                        <a href="#" class="project-link">Voir plus <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/300x200/0a192f/00ffff?text=Web+Analyzer" alt="Web Vulnerability Analyzer">
+                    <div class="project-info">
+                        <h3>Analyseur de vulnérabilités Web</h3>
+                        <p>Outil automatisé pour détecter les failles OWASP courantes.</p>
+                        <a href="#" class="project-link">Voir plus <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/300x200/0a192f/00ff00?text=Pentest+Lab" alt="Pentesting Lab">
+                    <div class="project-info">
+                        <h3>Laboratoire de pentesting</h3>
+                        <p>Environnement virtualisé complet pour tests d'intrusion.</p>
+                        <a href="#" class="project-link">Voir plus <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/300x200/0a192f/00ffff?text=Encryption+Tool" alt="Encryption Tool">
+                    <div class="project-info">
+                        <h3>Outil de chiffrement de fichiers</h3>
+                        <p>Application avec interface graphique pour chiffrement AES-256.</p>
+                        <a href="#" class="project-link">Voir plus <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION CERTIFICATIONS -->
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <h2 class="section-title glow-text">_certifications</h2>
+            <div class="certs-grid">
+                <div class="cert-card">
+                    <i class="fas fa-certificate"></i>
+                    <h3>CompTIA Security+</h3>
+                    <p>Validé • 2024</p>
+                </div>
+                <div class="cert-card">
+                    <i class="fas fa-certificate"></i>
+                    <h3>CEH (Certified Ethical Hacker)</h3>
+                    <p>En cours • 2024</p>
+                </div>
+                <div class="cert-card">
+                    <i class="fas fa-certificate"></i>
+                    <h3>Google Cybersecurity Certificate</h3>
+                    <p>Validé • 2023</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION CONTACT -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title glow-text">_contactez-moi</h2>
+            <div class="contact-container">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="nom" placeholder="Nom complet" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Email professionnel" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Votre message..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn primary-btn">Envoyer le message <i class="fas fa-paper-plane"></i></button>
+                </form>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>nanseuyahovi@gmail.com</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+237 651 590 692</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Douala, Cameroon</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Sibeunou nanseu yahovi - Cybersecurity Student. Tous droits réservés.</p>
+                <div class="social-links">
+                    <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Fichier JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
